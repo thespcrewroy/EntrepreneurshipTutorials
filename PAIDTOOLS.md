@@ -18,6 +18,8 @@
 ## Business Administration
 - **Diagramming**
     - **[Visio](https://www.microsoft.com/en-us/microsoft-365/visio/flowchart-software)**: Microsoft's diagramming app for flowcharts and general diagrams
+- **HR & Payroll Software**
+    - **[ADP Workforce Now](https://www.adp.com/what-we-offer/products/adp-workforce-now.aspx)**: ADP's HR, payroll, benefits, and time-tracking platform
 - **IT Administration**
     - **[Microsoft Windows Server](https://learn.microsoft.com/en-us/windows-server/)**: Microsoft's server OS for remote access, user management, and business services
 - **Market Research**

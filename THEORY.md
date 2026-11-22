@@ -4,6 +4,7 @@
 ## Business Administration
 - **Diagramming**: creating flowcharts, org charts, and process diagrams
 - **ERP (Enterprise Resource Planning)**: software businesses use to connect and manage their core daily operations
+- **HR & Payroll Software**: systems for managing employees, payroll, benefits, and time off
 - **IT Administration**: managing a business's servers, devices, user accounts, and remote access
 - **Market Research**: gathering and analyzing information about markets, competitors, and customers
 - **Presentation Software**: apps for creating and delivering slide-based visual presentations
@@ -32,9 +33,19 @@
     - **P2P Payments (Peer-to-Peer Payments)**: sending money directly between people through an app
 - **Investing**: buying, selling, managing, and researching financial assets to build wealth or generate returns
     - **Brokerage**: a firm that lets investors buy and sell stocks, funds, and other securities
+    - **Index Fund**: a fund that tracks a market index such as the S&P 500 or Nasdaq-100
+        - **ETF (Exchange-Traded Fund)**: a basket of securities that trades on an exchange like a single stock
     - **Market Data**: real-time and historical prices, news, and analytics on financial markets
+    - **Retirement Account**: a tax-advantaged account for long-term savings
+        - **401(k)**: an employer-sponsored retirement plan, often with an employer match
+        - **HSA (Health Savings Account)**: a triple tax-advantaged account for medical costs that can also be invested
+        - **Roth IRA (Roth Individual Retirement Account)**: an account funded with after-tax money that grows and withdraws tax-free
     - **Robo-Advisor**: an automated platform that builds and manages an investment portfolio using algorithms
 - **Payment Network**: a system that connects financial institutions, merchants, and consumers to authorize card transactions
+- **Personal Finance**: managing an individual's income, spending, saving, debt, and investments
+    - **Budgeting**: planning how income is split across needs, wants, and savings, e.g. the 50/30/20 rule
+    - **Emergency Fund**: 3 to 6 months of expenses saved for unexpected costs
+    - **HYSA (High-Yield Savings Account)**: a savings account that pays well above the average interest rate
 - **POS (Point of Sale)**: systems used to ring up sales, process payments, and track inventory
 
 ## Marketing

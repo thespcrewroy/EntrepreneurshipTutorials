@@ -91,6 +91,8 @@
     - **[Mastercard](https://www.mastercard.com/)**: global network that processes credit, debit, and prepaid card transactions
     - **[UnionPay](https://www.unionpayintl.com/en/)**: Chinese payment network for domestic and international card transactions
     - **[Visa](https://usa.visa.com/)**: global network that processes credit, debit, and prepaid card transactions
+- **Personal Finance**
+    - **[NerdWallet](https://www.nerdwallet.com/)**: free budgeting, net-worth tracking, and credit card comparisons
 - **POS (Point of Sale)**
     - **[North](https://north.com/)**: merchant services, payment processing, and POS solutions
 
