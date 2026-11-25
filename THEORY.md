@@ -47,6 +47,8 @@
     - **Emergency Fund**: 3 to 6 months of expenses saved for unexpected costs
     - **HYSA (High-Yield Savings Account)**: a savings account that pays well above the average interest rate
 - **POS (Point of Sale)**: systems used to ring up sales, process payments, and track inventory
+- **Time Value of Money**: money available now is worth more than the same amount later
+    - **Present Value**: what a future amount of money is worth today after discounting
 
 ## Marketing
 - **AI Marketing Tool**: AI that generates ad creatives, marketing copy, and branded campaigns
