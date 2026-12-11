@@ -54,6 +54,7 @@
 - **AI Marketing Tool**: AI that generates ad creatives, marketing copy, and branded campaigns
 - **Audio Editing**: recording, editing, and processing sound files
     - **DAW (Digital Audio Workstation)**: software for recording, mixing, and producing music and audio
+- **Blogging Platform**: a site for writing and publishing articles to an audience
 - **Email Marketing**: sending campaigns and automated messages to subscribers by email
 - **Graphic Design**: creating visual content such as social posts, flyers, logos, and layouts
     - **Desktop Publishing**: designing page layouts for print and digital documents like magazines and brochures
@@ -63,6 +64,7 @@
 - **Product Launch Platform**: site where makers launch new products for community discovery, upvotes, and feedback
 - **Screen Recording**: capturing a computer screen as video for tutorials, demos, or live streams
 - **SMS Marketing**: sending promotions and notifications to customers by text message
+- **Social Media Management**: scheduling, publishing, and analyzing posts across social platforms from one place
 - **Video Editing**: cutting, arranging, color grading, and exporting video footage
 
 ## Sales

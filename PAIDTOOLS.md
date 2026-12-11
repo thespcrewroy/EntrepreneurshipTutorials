@@ -52,6 +52,8 @@
         - **[Adobe Illustrator](https://helpx.adobe.com/illustrator/user-guide.html)**: vector design for illustrations, logos, icons, and scalable artwork
 - **Motion Graphics**
     - **[Adobe After Effects](https://helpx.adobe.com/after-effects/user-guide.html)**: motion graphics, visual effects, animation, and compositing
+- **Social Media Management**
+    - **[Hootsuite](https://help.hootsuite.com/)**: a social media management platform for scheduling, monitoring, and analyzing posts
 - **Video Editing**
     - **[Adobe Premiere Pro](https://helpx.adobe.com/premiere-pro/user-guide.html)**: professional video editing, production, and export
     - **[Apple Final Cut Pro](https://www.apple.com/final-cut-pro/)**: professional non-linear video editing for Mac

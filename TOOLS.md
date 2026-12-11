@@ -105,6 +105,8 @@
     - **[Audacity](https://www.audacityteam.org/)**: open-source software for recording, editing, and processing audio
     - **DAW (Digital Audio Workstation)**
         - **[Avid Pro Tools](https://www.avid.com/pro-tools)**: industry-standard DAW, with the free Pro Tools Intro edition
+- **Blogging Platform**
+    - **[Medium](https://help.medium.com/)**: an online publishing platform for writing articles and sharing them with a built-in audience
 - **[CameraDecision](https://cameradecision.com/)**: compares camera specs side by side against market leaders
 - **Email Marketing**
     - **[Amazon SES (Simple Email Service)](https://docs.aws.amazon.com/ses/)**: AWS's cloud service for sending and receiving email at scale
@@ -118,6 +120,8 @@
     - **[QuickTime Player](https://support.apple.com/guide/quicktime-player/welcome/mac)**: Apple's built-in Mac app for playing, recording, and trimming audio and video
 - **SMS Marketing**
     - **[Amazon SNS (Simple Notification Service)](https://docs.aws.amazon.com/sns/)**: AWS's managed service for sending notifications, including SMS
+- **Social Media Management**
+    - **[Postiz](https://github.com/gitroomhq/postiz-app)**: open-source social media scheduler for 30+ networks, with an MCP server for AI agents
 - **Video Editing**
     - **[CapCut](https://www.capcut.com/)**: video editor for creating and enhancing short-form and long-form content
     - **[DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve)**: professional editing, color grading, visual effects, and audio production
