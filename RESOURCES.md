@@ -173,6 +173,7 @@
 * [Progress](https://neurofore.ai/progress/)
 * [RoboMaze](https://robomaze.org/)
 * [Rosslite](https://rossilite.com/)
+* [ScrapingBee](https://www.scrapingbee.com/)
 * [SpotrCars](https://spotrcars.com/)
 * [Tranquil](https://projects.nmi.cool/2023/nmc/tranquil/)
 * [Wedding Weekender](https://weddingweekender.com/)
