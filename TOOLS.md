@@ -122,7 +122,6 @@
     - **[Amazon SNS (Simple Notification Service)](https://docs.aws.amazon.com/sns/)**: AWS's managed service for sending notifications, including SMS
 - **Social Media Management**
     - **[Claw Post](https://clawpost.net/api-docs)**: lets AI agents post to X, LinkedIn, Facebook, TikTok, and Instagram through your logged-in Chrome
-    - **[Postiz](https://github.com/gitroomhq/postiz-app)**: open-source social media scheduler for 30+ networks, with an MCP server for AI agents
     - **[PublishPort](https://www.publishport.app/docs)**: lets AI agents publish to 60+ platforms, including Medium, through your logged-in browser
 - **Video Editing**
     - **[CapCut](https://www.capcut.com/)**: video editor for creating and enhancing short-form and long-form content
