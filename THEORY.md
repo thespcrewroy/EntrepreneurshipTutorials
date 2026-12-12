@@ -65,6 +65,7 @@
 - **Screen Recording**: capturing a computer screen as video for tutorials, demos, or live streams
 - **SMS Marketing**: sending promotions and notifications to customers by text message
 - **Social Media Management**: scheduling, publishing, and analyzing posts across social platforms from one place
+    - **Social Listening**: monitoring online conversations for mentions of a brand, product, or topic
 - **Video Editing**: cutting, arranging, color grading, and exporting video footage
 
 ## Sales

@@ -123,6 +123,8 @@
 - **Social Media Management**
     - **[Claw Post](https://clawpost.net/api-docs)**: lets AI agents post to X, LinkedIn, Facebook, TikTok, and Instagram through your logged-in Chrome
     - **[PublishPort](https://www.publishport.app/docs)**: lets AI agents publish to 60+ platforms, including Medium, through your logged-in browser
+    - **Social Listening**
+        - **[F5Bot](https://f5bot.com/)**: free email alerts when your keywords are mentioned on Reddit, Hacker News, or Lobsters
 - **Video Editing**
     - **[CapCut](https://www.capcut.com/)**: video editor for creating and enhancing short-form and long-form content
     - **[DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve)**: professional editing, color grading, visual effects, and audio production
