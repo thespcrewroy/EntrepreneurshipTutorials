@@ -1,5 +1,3 @@
-# Business Tutorials
-
 <details>
 <summary>📖 Table of Contents</summary>
 <br />
@@ -46,7 +44,7 @@
 - **Business Model Canvas**
     - **[Strategyzer](https://www.strategyzer.com/)**: business model and strategy tools, including the Business Model Canvas
 - **Prototyping**
-    - **[Google Gemini Mixboard](https://labs.google.com/mixboard/welcome)**: AI concept board for generating product ideas and prototypes
+    - **[Google Gemini Mixboard](https://labs.google/mixboard/welcome)**: AI concept board for generating product ideas and prototypes
 - **Venture Capital**
     - **[YCombinator](https://www.ycombinator.com/apply)**: created a new model for funding early stage startups
 - **Whiteboarding**
