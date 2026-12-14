@@ -3,9 +3,11 @@
 
 ## Business Administration
 - **Diagramming**: creating flowcharts, org charts, and process diagrams
+- **E-Signature**: signing contracts and documents electronically with legally binding digital signatures
 - **ERP (Enterprise Resource Planning)**: software businesses use to connect and manage their core daily operations
 - **HR & Payroll Software**: systems for managing employees, payroll, benefits, and time off
 - **IT Administration**: managing a business's servers, devices, user accounts, and remote access
+- **Legal Tech**: software that automates legal research, contract review, drafting, and patent work
 - **Market Research**: gathering and analyzing information about markets, competitors, and customers
 - **Presentation Software**: apps for creating and delivering slide-based visual presentations
 - **Spreadsheet**: a grid-based app for organizing, calculating, analyzing, and charting data
@@ -22,6 +24,7 @@
 - **Banking**: institutions and services that manage money, accept deposits, provide loans, and process payments
     - **Core Banking System**: the back-end software that runs a bank's accounts, deposits, loans, and transactions
     - **Digital Bank**: a bank or fintech that operates entirely online through apps instead of branches
+- **Credit Bureau**: a company that collects credit histories and produces credit reports and scores
 - **Crowdfunding**: raising money for a project, product, or cause through many small contributions from the public
 - **Cryptocurrency**: decentralized digital technologies used to record transactions, tokenize assets, and transfer value
     - **Stablecoin**: a cryptocurrency designed to keep a stable value by pegging its price to an asset like the U.S. dollar
@@ -49,20 +52,24 @@
 - **POS (Point of Sale)**: systems used to ring up sales, process payments, and track inventory
 - **Time Value of Money**: money available now is worth more than the same amount later
     - **Present Value**: what a future amount of money is worth today after discounting
+- **Virtual Data Room**: a secure online repository for sharing confidential documents during due diligence and fundraising
 
 ## Marketing
 - **AI Marketing Tool**: AI that generates ad creatives, marketing copy, and branded campaigns
 - **Audio Editing**: recording, editing, and processing sound files
     - **DAW (Digital Audio Workstation)**: software for recording, mixing, and producing music and audio
 - **Blogging Platform**: a site for writing and publishing articles to an audience
+- **Digital Advertising**: paying to show ads on search engines, social media, and websites
 - **Email Marketing**: sending campaigns and automated messages to subscribers by email
 - **Graphic Design**: creating visual content such as social posts, flyers, logos, and layouts
     - **Desktop Publishing**: designing page layouts for print and digital documents like magazines and brochures
     - **Photo Editing**: enhancing, retouching, and organizing digital photos
     - **Vector Graphics**: creating scalable artwork such as logos and icons from paths instead of pixels
 - **Motion Graphics**: animated graphic design and visual effects for video
+- **Print Marketing**: physical promotional materials such as business cards, flyers, signage, and merchandise
 - **Product Launch Platform**: site where makers launch new products for community discovery, upvotes, and feedback
 - **Screen Recording**: capturing a computer screen as video for tutorials, demos, or live streams
+- **SEO (Search Engine Optimization)**: improving how a website or business ranks in search engine results
 - **SMS Marketing**: sending promotions and notifications to customers by text message
 - **Social Media Management**: scheduling, publishing, and analyzing posts across social platforms from one place
     - **Social Listening**: monitoring online conversations for mentions of a brand, product, or topic
@@ -71,6 +78,7 @@
 ## Sales
 - **Creator Monetization**: platforms that let creators earn money directly from fans and supporters
 - **CRM (Customer Relationship Management)**: a system used to manage a company's customer interactions, relationships, and data
+- **Help Desk**: software for managing customer support tickets, live chat, and self-service help centers
 - **Online Marketplace**: a platform where businesses and freelancers list products or services for buyers to find
 - **Payment Processing**: accepting card and online payments and depositing the funds to a business
 - **Product Research**: finding products with strong demand and profit potential to sell

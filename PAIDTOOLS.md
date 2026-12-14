@@ -14,14 +14,20 @@
 ## Accounting
 - **Bookkeeping**
     - **[Intuit QuickBooks](https://quickbooks.intuit.com/)**: manage finances and invoices, track expenses, and handle taxes
+    - **[Xero](https://central.xero.com/)**: cloud accounting for invoices, bank reconciliation, payroll, and financial reports
 
 ## Business Administration
 - **Diagramming**
     - **[Visio](https://www.microsoft.com/en-us/microsoft-365/visio/flowchart-software)**: Microsoft's diagramming app for flowcharts and general diagrams
+- **E-Signature**
+    - **[Docusign](https://support.docusign.com/)**: e-signature and agreement management platform for sending and signing documents
 - **HR & Payroll Software**
     - **[ADP Workforce Now](https://www.adp.com/what-we-offer/products/adp-workforce-now.aspx)**: ADP's HR, payroll, benefits, and time-tracking platform
 - **IT Administration**
     - **[Microsoft Windows Server](https://learn.microsoft.com/en-us/windows-server/)**: Microsoft's server OS for remote access, user management, and business services
+- **Legal Tech**
+    - **[Harvey](https://www.harvey.ai/)**: legal AI platform for research, document analysis, and drafting
+    - **[Solve Intelligence](https://www.solveintelligence.com/)**: AI platform for drafting patents and searching patent literature
 - **Market Research**
     - **[Gartner](https://www.gartner.com/)**: global research and advisory firm that helps organizations make data-driven decisions
 - **Presentation Software**
@@ -38,6 +44,8 @@
 - **Investing**
     - **Market Data**
         - **[Bloomberg Terminal](https://www.bloomberg.com/professional/products/bloomberg-terminal/)**: market data, financial news, analytics, and trading tools
+- **Virtual Data Room**
+    - **[Ideals](https://www.idealsvdr.com/)**: virtual data room for sharing documents securely during due diligence and M&A
 
 ## Marketing
 - **AI Marketing Tool**
@@ -61,6 +69,8 @@
 ## Sales
 - **CRM (Customer Relationship Management)**
     - **[Salesforce](https://www.salesforce.com/)**: cloud CRM for sales, customer service, marketing, and business workflows
+- **Help Desk**
+    - **[Intercom](https://www.intercom.com/help/)**: AI customer service platform with live chat, help desk, and the Fin AI agent
 
 ## Supply Chain
 - **Process Mining**

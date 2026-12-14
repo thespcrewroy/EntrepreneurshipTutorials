@@ -4,6 +4,7 @@
 <summary>📖 Table of Contents</summary>
 <br />
 
+- [Accounting](#accounting)
 - [Business Administration](#business-administration)
 - [Entrepreneurship](#entrepreneurship)
 - [Finance](#finance)
@@ -13,7 +14,13 @@
 
 </details>
 
+## Accounting
+- **Bookkeeping**
+    - **[Zoho Books](https://www.zoho.com/books/help/)**: online accounting for invoices, bills, banking, and taxes, free for small businesses
+
 ## Business Administration
+- **E-Signature**
+    - **[PandaDoc](https://support.pandadoc.com/)**: creates proposals, quotes, and contracts and collects e-signatures, with a free eSign plan
 - **ERP (Enterprise Resource Planning)**
     - **[Odoo](https://www.odoo.com/documentation/)**: open-source ERP and CRM
     - **[VaultPoint](https://vaultpoint.systems/)**: Divesh's open-source ERP and CRM
@@ -24,6 +31,7 @@
     - **[Prezi](https://prezi.com/)**: interactive presentation platform with zooming, non-linear slides
 - **[Pushbullet](https://www.pushbullet.com/)**: syncs messages, links, files, and alerts between computers and phones
 - **Spreadsheet**
+    - **[Airtable](https://support.airtable.com/)**: spreadsheet-database hybrid for organizing records with views, forms, and automations
     - **[Excel](https://support.microsoft.com/en-us/excel)**: Microsoft's spreadsheet app for organizing, analyzing, calculating, and visualizing data
 
 ## Entrepreneurship
@@ -32,6 +40,7 @@
         - **[Perplexity Comet](https://www.perplexity.ai/comet)**: AI browser with a built-in assistant that understands multi-tab context
     - **[Claude](https://claude.ai/)**: Anthropic's AI assistant that can autonomously handle complex multi-step knowledge tasks
     - **[Gemini Spark](https://gemini.google.com/)**: Google's 24/7 autonomous personal AI agent for multi-step knowledge tasks
+    - **[Google Gemini CC](https://labs.google/cc)**: Google Labs agent in Gmail that sends a daily briefing and helps when you email it
 - **AI Research Assistant**
     - **[Perplexity](https://www.perplexity.ai/)**: AI search engine that answers questions with live web research and exact citations
 - **Business Model Canvas**
@@ -56,6 +65,8 @@
         - **[Happen Bank (formerly LendingClub)](https://www.lendingclub.com/)**: digital bank offering personal loans, savings, and other banking products
         - **[SoFi](https://www.sofi.com/)**: digital banking, loans, investing, and other personal finance products
     - **[Wells Fargo](https://www.wellsfargo.com/)**: banking, credit cards, mortgages, loans, and investment services
+- **Credit Bureau**
+    - **[Experian](https://www.experian.com/)**: credit bureau offering free credit reports, FICO scores, and credit monitoring
 - **Crowdfunding**
     - **[GoFundMe](https://www.gofundme.com/)**: donation-based crowdfunding for personal causes, emergencies, and charities
     - **[Indiegogo](https://www.indiegogo.com/)**: crowdfunding for new products and tech with fixed or flexible funding
@@ -108,16 +119,25 @@
 - **Blogging Platform**
     - **[Medium](https://help.medium.com/)**: an online publishing platform for writing articles and sharing them with a built-in audience
 - **[CameraDecision](https://cameradecision.com/)**: compares camera specs side by side against market leaders
+- **Digital Advertising**
+    - **[Google Ads](https://support.google.com/google-ads)**: Google's platform for running search, display, YouTube, and shopping ad campaigns
 - **Email Marketing**
     - **[Amazon SES (Simple Email Service)](https://docs.aws.amazon.com/ses/)**: AWS's cloud service for sending and receiving email at scale
     - **[Mailchimp](https://mailchimp.com/)**: email marketing and automation platform for creating campaigns
 - **Graphic Design**
+    - **[Adobe Express](https://helpx.adobe.com/express/user-guide.html)**: Adobe's online design app for social graphics, flyers, and short videos, with a free plan
     - **[Canva](https://www.canva.com/)**: online graphic design platform for creating visual content of all kinds
+    - **Photo Editing**
+        - **[Picsart](https://picsart.com/)**: AI photo and video editor for background removal, upscaling, and vector conversion
+- **Print Marketing**
+    - **[VistaPrint](https://www.vistaprint.com/)**: online printing for business cards, signage, apparel, and packaging
 - **Product Launch Platform**
     - **[Open-Launch](https://github.com/openlaunch-org/Open-Launch)**: open-source Product Hunt alternative for launching and upvoting tech products
 - **Screen Recording**
     - **[OBS Studio](https://obsproject.com/)**: open-source software for screen recording, live streaming, and real-time video production
     - **[QuickTime Player](https://support.apple.com/guide/quicktime-player/welcome/mac)**: Apple's built-in Mac app for playing, recording, and trimming audio and video
+- **SEO (Search Engine Optimization)**
+    - **[Google Business Profile](https://support.google.com/business)**: free listing that controls how a business appears on Google Search and Maps
 - **SMS Marketing**
     - **[Amazon SNS (Simple Notification Service)](https://docs.aws.amazon.com/sns/)**: AWS's managed service for sending notifications, including SMS
 - **Social Media Management**
@@ -137,7 +157,11 @@
     - **[Ko-fi](https://ko-fi.com/)**: creator tips, memberships, commissions, and digital shop sales
     - **[Patreon](https://www.patreon.com/)**: fans pay creators recurring subscriptions for exclusive content
 - **CRM (Customer Relationship Management)**
+    - **[Bigin](https://www.bigin.com/)**: Zoho's pipeline-centric CRM for small businesses, with a free plan
     - **[HubSpot](https://www.hubspot.com/)**: CRM and marketing automation for sales, customer service, and inbound marketing
+    - **[Zoho CRM](https://www.zoho.com/crm/help/)**: CRM for managing leads, deals, and sales workflows, free for up to 3 users
+- **Help Desk**
+    - **[Zoho Desk](https://www.zoho.com/desk/help/)**: help desk for customer support tickets, with a free plan for small teams
 - **Online Marketplace**
     - **[Etsy](https://www.etsy.com/)**: online marketplace for handmade, vintage, and digital goods
     - **[Fiverr](https://www.fiverr.com/)**: freelance marketplace where sellers offer fixed-price service packages ("gigs")
